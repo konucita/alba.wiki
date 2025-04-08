@@ -5,4 +5,3 @@ Welcome to the alba wiki!
 [proyectos](./readme.md)
 ***
 
-[proyectos](./readme.md)
