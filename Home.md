@@ -1,7 +1,7 @@
 Welcome to the alba wiki!
 ***
 
-#home 
+# Home 
 - [proyectos](./readme.md)
 ***
 
