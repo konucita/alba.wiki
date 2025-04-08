@@ -8,6 +8,8 @@ Welcome to the alba wiki!
 - [home](./readme.md)
 - [proyectos](./readme.md)
 - [documentacion](./readme.md)
+<summary> Proyectos </summary>
+<summary> Documentacion </summary>
 
 </details>
 ***
