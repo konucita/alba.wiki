@@ -5,6 +5,7 @@ Welcome to the alba wiki!
 <details>
 
 <summary> Home </summary>
+
 - [home](./readme.md)
 - [proyectos](./readme.md)
 - [documentacion](./readme.md)
