@@ -2,8 +2,10 @@ Welcome to the alba wiki!
 ***
 
 # Home 
+<details>
 <summary> Home </summary>
-- [proyectos</summary>](./readme.md)
-</summary>
+
+- [proyectos](./readme.md)
+</details>
 ***
 
